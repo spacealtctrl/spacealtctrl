@@ -30,7 +30,7 @@
 <!-- START_STATS -->
 <p align="center">
     <a href="https://github.com/spacealtctrl">
-      <img src="https://img.shields.io/badge/Total%20Stars-240-7afcff?style=flat-square&logo=github&logoColor=black" alt="Profile Stars" />
+      <img src="https://img.shields.io/badge/Total%20Stars-241-7afcff?style=flat-square&logo=github&logoColor=black" alt="Profile Stars" />
     </a>
     <a href="https://github.com/spacealtctrl">
       <img src="https://img.shields.io/badge/Total%20Forks-24-7afcff?style=flat-square&logo=github&logoColor=black" alt="Profile Forks" />
